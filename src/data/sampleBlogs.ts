@@ -15,7 +15,7 @@ Remember, technology should serve us, not the other way around. By making small,
     author: 'Sarah Mitchell',
     category: 'Lifestyle',
     imageUrl: '',
-    createdAt: new Date('2024-01-15'),
+    createdAt: new Date('2024-02-15'),
     isFeatured: true,
     readTime: 6
   },
